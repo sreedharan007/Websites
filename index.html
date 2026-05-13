@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderluxe — Premium Travel Experiences</title>
+  <meta name="description" content="Discover extraordinary destinations with Wanderluxe. Curated luxury travel experiences, handpicked itineraries, and unforgettable adventures await." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ Navbar ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">Wander<span>luxe</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#newsletter">Contact</a></li>
+        <li><button class="btn-nav" id="bookNowNav">Book Now</button></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ Hero ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Tropical paradise beach at sunset" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="particles"></div>
+    <div class="hero-content container">
+      <div class="hero-badge"><span class="dot"></span> Luxury Travel Redefined</div>
+      <h1>Explore the World's<br/>Most <span class="highlight">Extraordinary</span> Places</h1>
+      <p>Curated journeys to breathtaking destinations. Immerse yourself in luxury, culture, and adventure with Wanderluxe.</p>
+      <div class="hero-cta">
+        <button class="btn-primary" id="exploreCta">✦ Explore Destinations</button>
+        <button class="btn-secondary" id="watchCta">▶ Watch Our Story</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-number" data-count="150" data-suffix="+">0</div>
+          <div class="stat-label">Destinations</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="25" data-suffix="K+">0</div>
+          <div class="stat-label">Happy Travelers</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="98" data-suffix="%">0</div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="12" data-suffix="+">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Search Bar ═══ -->
+  <section class="search-section">
+    <div class="container">
+      <form class="search-bar" id="searchForm">
+        <div class="search-field">
+          <label for="searchDest">Destination</label>
+          <input type="text" id="searchDest" placeholder="Where do you want to go?" />
+        </div>
+        <div class="search-field">
+          <label for="searchDate">Travel Date</label>
+          <input type="date" id="searchDate" />
+        </div>
+        <div class="search-field">
+          <label for="searchGuests">Guests</label>
+          <select id="searchGuests">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4+ Guests</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="searchBudget">Budget</label>
+          <select id="searchBudget">
+            <option>Any Budget</option>
+            <option>$500 – $1,500</option>
+            <option>$1,500 – $3,000</option>
+            <option>$3,000 – $5,000</option>
+            <option>$5,000+</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-search" id="searchBtn">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══ Destinations ═══ -->
+  <section class="section" id="destinations">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Popular Destinations</div>
+        <h2>Handpicked Paradises Await</h2>
+        <p>From sun-kissed islands to alpine peaks, discover destinations curated for the discerning traveler.</p>
+      </div>
+      <div class="destinations-grid">
+        <div class="dest-card fade-up" id="destSantorini">
+          <img src="images/santorini.png" alt="Santorini, Greece" />
+          <div class="dest-card-overlay">
+            <span class="dest-card-tag">Trending</span>
+            <h3>Santorini Escape</h3>
+            <div class="dest-location">📍 Greece, Europe</div>
+            <div class="dest-price">$2,499 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="dest-card fade-up" id="destBali">
+          <img src="images/bali.png" alt="Bali, Indonesia" />
+          <div class="dest-card-overlay">
+            <span class="dest-card-tag">Best Seller</span>
+            <h3>Bali Serenity</h3>
+            <div class="dest-location">📍 Indonesia, Asia</div>
+            <div class="dest-price">$1,899 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="dest-card fade-up" id="destSwitzerland">
+          <img src="images/switzerland.png" alt="Swiss Alps" />
+          <div class="dest-card-overlay">
+            <span class="dest-card-tag">Adventure</span>
+            <h3>Swiss Alpine Dream</h3>
+            <div class="dest-location">📍 Switzerland, Europe</div>
+            <div class="dest-price">$3,199 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="dest-card fade-up" id="destJapan">
+          <img src="images/japan.png" alt="Japan" />
+          <div class="dest-card-overlay">
+            <span class="dest-card-tag">Cultural</span>
+            <h3>Japan Discovery</h3>
+            <div class="dest-location">📍 Tokyo & Kyoto, Asia</div>
+            <div class="dest-price">$2,799 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="dest-card fade-up" id="destMaldives">
+          <img src="images/maldives.png" alt="Maldives" />
+          <div class="dest-card-overlay">
+            <span class="dest-card-tag">Luxury</span>
+            <h3>Maldives Paradise</h3>
+            <div class="dest-location">📍 Maldives, Indian Ocean</div>
+            <div class="dest-price">$4,299 <span>/ person</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Features ═══ -->
+  <section class="section" id="features" style="background: var(--primary-light);">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Why Choose Wanderluxe</div>
+        <h2>Travel Without Compromise</h2>
+        <p>We handle every detail so you can focus on making memories.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-up" id="featureCurated">
+          <div class="feature-icon">🗺️</div>
+          <h3>Curated Itineraries</h3>
+          <p>Every trip is hand-crafted by local experts who know the hidden gems and secret spots.</p>
+        </div>
+        <div class="feature-card fade-up" id="featureLuxury">
+          <div class="feature-icon">🏨</div>
+          <h3>Luxury Stays</h3>
+          <p>From boutique hotels to overwater villas — only the finest accommodations make our list.</p>
+        </div>
+        <div class="feature-card fade-up" id="featureSupport">
+          <div class="feature-icon">🛡️</div>
+          <h3>24/7 Concierge</h3>
+          <p>Round-the-clock support wherever you are. One call and we take care of everything.</p>
+        </div>
+        <div class="feature-card fade-up" id="featurePrice">
+          <div class="feature-icon">💎</div>
+          <h3>Best Price Guarantee</h3>
+          <p>Premium experiences at competitive prices. Found it cheaper? We'll match it, guaranteed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Testimonials ═══ -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-up">
+        <div class="section-tag">Traveler Stories</div>
+        <h2>What Our Guests Say</h2>
+        <p>Real experiences from travelers who chose Wanderluxe for their dream vacations.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-up" id="review1">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Our Santorini trip was absolutely magical. Every detail was perfect — from the sunset dinner on the caldera to the private catamaran tour. Wanderluxe exceeded every expectation."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SC</div>
+            <div>
+              <div class="testimonial-name">Sarah Chen</div>
+              <div class="testimonial-role">Santorini, 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up" id="review2">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"The Bali itinerary was a perfect mix of adventure and relaxation. Hidden temples, cooking classes, and a spa day that I still dream about. Simply unforgettable."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus Rodriguez</div>
+              <div class="testimonial-role">Bali, 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-up" id="review3">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"Switzerland with Wanderluxe was a once-in-a-lifetime experience. The chalet was stunning, the train journeys were breathtaking, and the fondue? Perfection."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AL</div>
+            <div>
+              <div class="testimonial-name">Aisha Laghari</div>
+              <div class="testimonial-role">Switzerland, 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Newsletter ═══ -->
+  <section class="section newsletter-section" id="newsletter">
+    <div class="container">
+      <div class="newsletter-content fade-up">
+        <div class="section-tag">Stay Inspired</div>
+        <h2>Get Exclusive Travel Deals</h2>
+        <p>Join 25,000+ travelers who receive our weekly curated deals, hidden-gem guides, and early access to seasonal offers.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email" required id="newsletterEmail" />
+          <button type="submit" id="newsletterSubmit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">Wander<span>luxe</span></a>
+          <p>Crafting extraordinary travel experiences since 2014. Your journey, our passion.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" id="socialFb">f</a>
+            <a href="#" aria-label="Instagram" id="socialIg">📷</a>
+            <a href="#" aria-label="Twitter" id="socialTw">𝕏</a>
+            <a href="#" aria-label="YouTube" id="socialYt">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Destinations</h4>
+          <a href="#">Europe</a>
+          <a href="#">Asia</a>
+          <a href="#">Americas</a>
+          <a href="#">Africa</a>
+          <a href="#">Oceania</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+          <a href="#">Press</a>
+          <a href="#">Partners</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cancellation</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Wanderluxe. All rights reserved. Designed with ♥ for the modern explorer.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
